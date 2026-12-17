@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'scripts', 'cities-data.json')
 BASE_URL = 'https://www.defariaconstruction.com'
 REVIEW_URL = 'https://maps.app.goo.gl/NyJRGok7wk3D4Hzx9'  # avaliacoes no Google Maps (DeFaria)
-BBB_URL = 'https://www.bbb.org/us/ma/lynn/profile/construction/defaria-carpentry-inc-0021-493703'
+BBB_URL = 'https://www.bbb.org/us/ma/lynn/profile/construction/defaria-construction-0021-493703'
 try:
     import os as _os2, sys as _sys2
     _sys2.path.insert(0, _os2.path.dirname(_os2.path.abspath(__file__)))
